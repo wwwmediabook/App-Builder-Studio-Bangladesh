@@ -1,0 +1,6 @@
+{
+  "name": "Native WebView App Builder Pro",
+  "description": "Create, customize, and compile professional Android WebView apps from websites or local HTML projects directly on your device.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
